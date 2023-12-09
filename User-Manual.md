@@ -14,9 +14,9 @@ We have provided a test transcript in the test-transcript folder in the reposito
 1. Once you click the Transfer Credit Page, click the **`Choose File Button`**
 2. Navigate to the `test-transcript` folder and click a transcript to upload.
 3. After uploading the transcript, use the dropdowns to click a 
-> > College: College of Engineering
-> > Department: Computer Science(CS)
-> > Major: Computer Science
+* College: College of Engineering
+* Department: Computer Science(CS)
+* Major: Computer Science
 4. After choosing a major the curriculum guide will show.
 5. The student's course that will transfer over and apply to the curriculum guide will also show.
 
