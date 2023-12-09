@@ -1,6 +1,6 @@
 This wiki page serves as a guide for using and testing our website. 
 
-We have provided test transcripts in the test-transcript folder in the repository that can be used with our website. 
+We have provided a test transcript in the test-transcript folder in the repository that can be used with our website. 
 
 ## Download Zip File
 1. Click the **green code button** on the right-hand side of the page.
@@ -13,9 +13,12 @@ We have provided test transcripts in the test-transcript folder in the repositor
 ## Instructions to use the Transfer Credit Page
 1. Once you click the Transfer Credit Page, click the **`Choose File Button`**
 2. Navigate to the `test-transcript` folder and click a transcript to upload.
-3. After uploading the transcript, use the dropdowns to click a college, department, and major.
+3. After uploading the transcript, use the dropdowns to click a 
+> > College: College of Engineering
+> > Department: Computer Science(CS)
+> > Major: Computer Science
 4. After choosing a major the curriculum guide will show.
-5. The students course that will transfer over and apply to the curriculum guide will also show.
+5. The student's course that will transfer over and apply to the curriculum guide will also show.
 
 
 
