@@ -9,8 +9,8 @@ We have provided a test transcript in the test-transcript folder in the reposito
 4. Click the terminal tab and open two terminals. 
 5. In one terminal: 
 `cd backend` 
-`pip install flask'
-`pip install -U flask-cors'
+`pip install flask`
+`pip install -U flask-cors`
 `pip install PyPDF2`
 `python app.py`
 6. In the second terminal: `cd frontend` & `npm start`
